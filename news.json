@@ -23,17 +23,17 @@
     },
     {
       "kind": "Research paper",
+      "title": "Impact of KIT mutations on prognosis in pediatric acute myeloid leukemia with RUNX1::RUNX1T1 fusion: a systematic review and meta-analysis",
+      "source": "Frontiers in oncology",
+      "date": "2026-11-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104906/"
+    },
+    {
+      "kind": "Research paper",
       "title": "Case Report: Low-dose AML therapy with the Brazilian pediatric GELMAI protocol as a bridge strategy during a high-risk pregnancy complicated by severe infection: sustained maternal remission and survival with favorable early developmental follow-up",
       "source": "Frontiers in medicine",
       "date": "2026-11-09",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43074942/"
-    },
-    {
-      "kind": "Research paper",
-      "title": "Fulminant congenital leukemia presenting with coma and intracranial hemorrhage: the first case report from Kazakhstan",
-      "source": "Frontiers in pediatrics",
-      "date": "2026-11-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43061536/"
     },
     {
       "kind": "Clinical trial",
@@ -47,5 +47,5 @@
     "pubmed": "ok (4)",
     "clinicaltrials": "ok (2)"
   },
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
 }
