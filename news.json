@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "kind": "Research paper",
+      "title": "Proceedings of the 2025 Society for Hematopathology/European Association for Haematopathology Workshop-Session 2: Infant acute myeloid leukemia including Down syndrome-related myeloid neoplasms",
+      "source": "Journal of hematopathology",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117483/"
+    },
+    {
       "kind": "Clinical trial",
       "title": "Multicenter Study of Treatment for Pediatric Acute Myeloid Leukemia",
       "source": "ClinicalTrials.gov",
@@ -13,13 +20,6 @@
       "source": "Pediatric blood & cancer",
       "date": "2026-11-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43082050/"
-    },
-    {
-      "kind": "Research paper",
-      "title": "Pediatric Acute Myeloid Leukemia Treatment Outcomes: A Retrospective Cohort Study on Prognostic Factors and Survival in a Low- to Middle-Income Country",
-      "source": "Acta haematologica",
-      "date": "2026-11-21",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43066622/"
     },
     {
       "kind": "Research paper",
@@ -47,5 +47,5 @@
     "pubmed": "ok (4)",
     "clinicaltrials": "ok (2)"
   },
-  "updated": "2026-11-28"
+  "updated": "2026-12-02"
 }
