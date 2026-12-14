@@ -2,6 +2,13 @@
   "items": [
     {
       "kind": "Research paper",
+      "title": "Measurable residual disease detection by RT-qPCR for pediatric acute myeloid leukemia",
+      "source": "Blood advances",
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180974/"
+    },
+    {
+      "kind": "Research paper",
       "title": "CAR T-cell therapy in pediatric AML: current limitations and emerging opportunities",
       "source": "Hematology. American Society of Hematology. Education Program",
       "date": "2026-12-11",
@@ -34,18 +41,11 @@
       "source": "ClinicalTrials.gov",
       "date": "2026-10-29",
       "url": "https://clinicaltrials.gov/study/NCT07905027"
-    },
-    {
-      "kind": "Research paper",
-      "title": "EZH2-driven immune evasion at disease presentation defines high-risk t(16;21) FUS::ERG pediatric AML",
-      "source": "Blood neoplasia",
-      "date": "2026-09-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43168773/"
     }
   ],
   "sources": {
     "pubmed": "ok (4)",
     "clinicaltrials": "ok (2)"
   },
-  "updated": "2026-12-12"
+  "updated": "2026-12-14"
 }
