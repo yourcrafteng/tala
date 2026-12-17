@@ -2,6 +2,13 @@
   "items": [
     {
       "kind": "Research paper",
+      "title": "Pediatric acute myeloid leukemia with del(7q) is biologically and clinically distinct from monosomy 7 and its prognosis depends on the coexisting molecular background",
+      "source": "Haematologica",
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200766/"
+    },
+    {
+      "kind": "Research paper",
       "title": "Measurable residual disease detection by RT-qPCR for pediatric acute myeloid leukemia",
       "source": "Blood advances",
       "date": "2026-12-13",
@@ -16,17 +23,10 @@
     },
     {
       "kind": "Research paper",
-      "title": "Antibody-drug conjugates in pediatric AML: delivering targeted payloads",
-      "source": "Hematology. American Society of Hematology. Education Program",
-      "date": "2026-12-11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171192/"
-    },
-    {
-      "kind": "Research paper",
-      "title": "Recent advances in the treatment of paediatric acute myeloid leukaemia",
-      "source": "Current opinion in pediatrics",
-      "date": "2026-12-11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170176/"
+      "title": "Research Advances of MNX1 in t(7;12) Infant Acute Myeloid Leukemia: From Molecular Mechanisms to Clinical Translation",
+      "source": "Cancer medicine",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202877/"
     },
     {
       "kind": "Clinical trial",
@@ -47,5 +47,5 @@
     "pubmed": "ok (4)",
     "clinicaltrials": "ok (2)"
   },
-  "updated": "2026-12-14"
+  "updated": "2026-12-17"
 }
