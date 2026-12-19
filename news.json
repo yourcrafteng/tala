@@ -2,6 +2,13 @@
   "items": [
     {
       "kind": "Research paper",
+      "title": "Cytogenetic changes between diagnosis and relapse portend an inferior outcome in paediatric acute myeloid leukaemia. A NOPHO-AML cohort study",
+      "source": "British journal of haematology",
+      "date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212757/"
+    },
+    {
+      "kind": "Research paper",
       "title": "Pediatric acute myeloid leukemia with del(7q) is biologically and clinically distinct from monosomy 7 and its prognosis depends on the coexisting molecular background",
       "source": "Haematologica",
       "date": "2026-12-17",
@@ -13,13 +20,6 @@
       "source": "Blood advances",
       "date": "2026-12-13",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180974/"
-    },
-    {
-      "kind": "Research paper",
-      "title": "CAR T-cell therapy in pediatric AML: current limitations and emerging opportunities",
-      "source": "Hematology. American Society of Hematology. Education Program",
-      "date": "2026-12-11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171217/"
     },
     {
       "kind": "Research paper",
@@ -47,5 +47,5 @@
     "pubmed": "ok (4)",
     "clinicaltrials": "ok (2)"
   },
-  "updated": "2026-12-17"
+  "updated": "2026-12-19"
 }
