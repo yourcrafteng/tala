@@ -2,24 +2,24 @@
   "items": [
     {
       "kind": "Research paper",
+      "title": "Comment on \"Pre-Emptive Azacitidine for Molecular Relapse in Pediatric AML: Results of the AMoRe2017 Trial\"",
+      "source": "Pediatric blood & cancer",
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230751/"
+    },
+    {
+      "kind": "Research paper",
+      "title": "CD276 Expression Refines Risk Stratification and Predicts Gemtuzumab Ozogamicin Toxicity in Pediatric Acute Myeloid Leukemia",
+      "source": "International journal of cancer",
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230721/"
+    },
+    {
+      "kind": "Research paper",
       "title": "Cytogenetic changes between diagnosis and relapse portend an inferior outcome in paediatric acute myeloid leukaemia. A NOPHO-AML cohort study",
       "source": "British journal of haematology",
       "date": "2026-12-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43212757/"
-    },
-    {
-      "kind": "Research paper",
-      "title": "Pediatric acute myeloid leukemia with del(7q) is biologically and clinically distinct from monosomy 7 and its prognosis depends on the coexisting molecular background",
-      "source": "Haematologica",
-      "date": "2026-12-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43200766/"
-    },
-    {
-      "kind": "Research paper",
-      "title": "Measurable residual disease detection by RT-qPCR for pediatric acute myeloid leukemia",
-      "source": "Blood advances",
-      "date": "2026-12-13",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43180974/"
     },
     {
       "kind": "Research paper",
@@ -47,5 +47,5 @@
     "pubmed": "ok (4)",
     "clinicaltrials": "ok (2)"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-23"
 }
