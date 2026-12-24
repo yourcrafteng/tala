@@ -16,17 +16,17 @@
     },
     {
       "kind": "Research paper",
+      "title": "Integrating high-throughput drug screening with transcriptome sequencing to identify candidate chemosensitivity markers in pediatric acute myeloid leukemia: an exploratory study",
+      "source": "Cancer treatment and research communications",
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233716/"
+    },
+    {
+      "kind": "Research paper",
       "title": "Cytogenetic changes between diagnosis and relapse portend an inferior outcome in paediatric acute myeloid leukaemia. A NOPHO-AML cohort study",
       "source": "British journal of haematology",
       "date": "2026-12-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43212757/"
-    },
-    {
-      "kind": "Research paper",
-      "title": "Research Advances of MNX1 in t(7;12) Infant Acute Myeloid Leukemia: From Molecular Mechanisms to Clinical Translation",
-      "source": "Cancer medicine",
-      "date": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43202877/"
     },
     {
       "kind": "Clinical trial",
@@ -47,5 +47,5 @@
     "pubmed": "ok (4)",
     "clinicaltrials": "ok (2)"
   },
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
