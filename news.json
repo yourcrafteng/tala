@@ -2,6 +2,13 @@
   "items": [
     {
       "kind": "Research paper",
+      "title": "Zwaan CM, Tasian SK, Aplenc R, et al. Diagnosis and management of AML in pediatric patients: consensus recommendations from an international expert panel. Blood. 2026;147(14):1532-1561",
+      "source": "Blood",
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239704/"
+    },
+    {
+      "kind": "Research paper",
       "title": "Comment on \"Pre-Emptive Azacitidine for Molecular Relapse in Pediatric AML: Results of the AMoRe2017 Trial\"",
       "source": "Pediatric blood & cancer",
       "date": "2026-12-23",
@@ -22,13 +29,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43233716/"
     },
     {
-      "kind": "Research paper",
-      "title": "Cytogenetic changes between diagnosis and relapse portend an inferior outcome in paediatric acute myeloid leukaemia. A NOPHO-AML cohort study",
-      "source": "British journal of haematology",
-      "date": "2026-12-18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43212757/"
-    },
-    {
       "kind": "Clinical trial",
       "title": "Multicenter Study of Treatment for Pediatric Acute Myeloid Leukemia",
       "source": "ClinicalTrials.gov",
@@ -47,5 +47,5 @@
     "pubmed": "ok (4)",
     "clinicaltrials": "ok (2)"
   },
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
